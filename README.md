@@ -44,8 +44,7 @@ Digital payment volumes in India have grown rapidly, yet merchant penetration, t
 ├── notebooks/
 │   └── India_UPI_Pulse_Analysis.ipynb     # End-to-end Python, SQL & insights notebook
 ├── sql/
-│   └── upi_pulse_analysis.sql             # Star-schema DDL + 12 MySQL 8.0 queries
-├── charts/                                # 4 publication-grade EDA charts (PNG)
+│   └── upi_pulse_analysis.sql             # Star-schema DDL + 12 MySQL 8.0 queries                               
 ├── reports/
 │   └── UPI_Pulse_Analytics_Report.pdf     # Executive 4-page PDF report
 ├── data/clean/                            # Cleaned star-schema CSVs (generated locally)
